@@ -4,6 +4,14 @@
 
 # AI Job Search
 
+## About this fork
+
+This is a fork maintained by [Ronee Medhi](https://productbyronee.me) for reference and evaluation. It is kept here to follow upstream work on an AI job application framework built on Claude Code. All credit for the original project goes to its upstream authors, and the upstream documentation in this README is preserved as published.
+
+- Upstream repository: [https://github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)
+- Portfolio: [productbyronee.me](https://productbyronee.me)
+- Licence: upstream MIT licence, see [LICENSE](LICENSE)
+
 *The job search that runs on your machine.*
 
 <p align="center">
